@@ -18,6 +18,7 @@ build/
 
 # ===== 数据库 / 运行时数据 =====
 backend/data/
+backend/logs/
 *.db
 *.sqlite3
 
@@ -35,6 +36,12 @@ backend/docs/resume_description.md
 # ===== 本地改动说明/审查报告（默认不入库，用户明确要求时才提交） =====
 改动说明-*.md
 仓库审查报告-*.md
+
+# ===== 本次投稿验证用的临时虚拟环境 =====
+.venv-ha/
+
+# ===== 投稿 PR 用的 fork 克隆（临时目录） =====
+.hello-agents-fork/
 
 # ===== IDE / 编辑器 =====
 .idea/
