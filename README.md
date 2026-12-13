@@ -4,6 +4,28 @@
 
 [![Powered by CloudBase](https://7463-tcb-advanced-a656fc-1257967285.tcb.qcloud.la/mcp/powered-by-cloudbase-badge.svg)](https://github.com/TencentCloudBase/CloudBase-AI-ToolKit)
 
+<!-- ============ 截图预留区（截图补齐后取消注释） ============
+使用说明：
+1. 把小程序截图放到 docs/screenshots/ 目录，按下面文件名命名
+2. 删除本段 HTML 注释的开头与结尾，让下方内容显示出来
+3. 单张图片控制在 300KB 以内、宽度 240~320px
+4. 截图前务必遮挡：微信昵称头像、手机号、user_id、真实位置、任何密钥
+
+| 首页 | 填写需求 | 生成中 |
+|:---:|:---:|:---:|
+| ![首页](docs/screenshots/01-home.png) | ![填写需求](docs/screenshots/02-form.png) | ![生成中](docs/screenshots/03-loading.png) |
+
+| 行程结果 | 我的行程 |
+|:---:|:---:|
+| ![行程结果](docs/screenshots/04-result.png) | ![我的行程](docs/screenshots/05-my.png) |
+============ 截图预留区 ============ -->
+
+## 界面预览
+
+![AI 旅行规划演示](docs/screenshots/demo.gif)
+
+> 当前状态：已完成后端本地化改造与 140 项自动化测试；线上部署待主体资质审核。
+
 ## 项目架构
 
 ```
